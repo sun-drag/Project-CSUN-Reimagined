@@ -1,5 +1,6 @@
 // Future Campus Resource Finder search and filtering will go here.
 // Campus resource entries. Keep these grouped by the filter category keys below.
+// Campus resource entries. Keep these grouped by the filter category keys below.
 const resources = [
   {
     name: "University Advising",
@@ -218,19 +219,19 @@ const categories = [
   {
     key: "basic",
     title: "Money & Basic Needs",
-    icon: "♥",
+    icon: "💰",
     description: "Financial aid, food, housing, and student account help.",
   },
   {
     key: "wellness",
     title: "Health & Wellness",
-    icon: "⚕",
+    icon: "🏥",
     description: "Medical, counseling, and wellness services.",
   },
   {
     key: "access",
     title: "Access & Community",
-    icon: "✦",
+    icon: "♿️",
     description: "Accessibility, student success, and community support.",
   },
   {
@@ -242,7 +243,7 @@ const categories = [
   {
     key: "safety",
     title: "Safety & Transit",
-    icon: "⚑",
+    icon: "🚦",
     description: "Campus police, parking, and transportation.",
   },
 ];
@@ -321,7 +322,6 @@ function renderResourceGroup(category, items) {
           <h3>${category.title}</h3>
           <p>${category.description}</p>
         </div>
-        <span class="group-count">${items.length}</span>
       </div>
       <ul class="resource-list">${resourceLinks}</ul>
     </article>
