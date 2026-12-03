@@ -314,7 +314,7 @@ function renderResourceGroup(category, items) {
     .join("");
 
   return `
-    <article class="group-card">
+    <article class="group-card" id="category-${category.key}">
       <div class="group-heading">
         <span class="group-icon" aria-hidden="true">${category.icon}</span>
         <div class="group-intro">
@@ -372,6 +372,34 @@ search.addEventListener("input", () => {
   writePageState("campusResourcesSearch", search.value);
   renderResources();
 });
+document.querySelectorAll('.quick-card[href^="#category-"]').forEach((card) => {
+  card.addEventListener("click", (event) => {
+    event.preventDefault();
 
+    const targetId = card.getAttribute("href").slice(1);
+
+    activeFilter = "all";
+    search.value = "";
+    writePageState("campusResourcesFilter", activeFilter);
+    writePageState("campusResourcesSearch", "");
+    updateFilterButtons();
+    renderResources();
+
+    requestAnimationFrame(() => {
+      const target = document.getElementById(targetId);
+
+      if (target) {
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+
+        target.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "start",
+        });
+      }
+    });
+  });
+});
 updateFilterButtons();
 renderResources();
