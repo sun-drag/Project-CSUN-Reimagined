@@ -1,6 +1,5 @@
 // Future Campus Resource Finder search and filtering will go here.
 // Campus resource entries. Keep these grouped by the filter category keys below.
-// Campus resource entries. Keep these grouped by the filter category keys below.
 const resources = [
   {
     name: "University Advising",
