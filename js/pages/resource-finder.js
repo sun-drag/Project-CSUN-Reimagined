@@ -152,15 +152,6 @@ const resources = [
     url: "https://www.csun.edu/career/students",
   },
   {
-    name: "Veterans Resource Center",
-    category: "life",
-    tag: "Career & campus life",
-    icon: "★",
-    description:
-      "Connect with academic, personal, and professional support for student veterans.",
-    url: "https://www.csun.edu/vrc/about",
-  },
-  {
     name: "Campus Events",
     category: "life",
     tag: "Career & campus life",
@@ -179,6 +170,14 @@ const resources = [
     url: "https://www.csun.edu/as",
   },
   {
+  name: "University Student Union",
+  category: "life",
+  tag: "Career & campus life",
+  icon: "🏛️",
+  description: "Explore the University Student Union and its programs and services.",
+  url: "https://www.csun.edu/usu",
+},
+{
     name: "Student Technology Resources",
     category: "life",
     tag: "Career & campus life",
